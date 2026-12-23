@@ -1,10 +1,15 @@
 # AirBuild plugins
 
 The AirBuild MCP server, `https://mcp.air.build/mcp`, packaged for the places
-that install MCP servers as plugins. With it you can make App Store ready iPhone
-apps, and more, from the AI assistant you already use: say what you want, and
-[AirBuild](https://air.build) builds it in the cloud, runs it on a Simulator and
-takes it to TestFlight and the App Store.
+that install MCP servers as plugins. Use [AirBuild](https://air.build) from the AI
+assistant you already have, in any of these ways or several at once:
+
+- **Your own code.** Your coding agent writes the app; AirBuild runs it on a cloud
+  Simulator and, once you have uploaded a build, handles TestFlight and the App
+  Store.
+- **Your Agents.** Describe an app, and your AirBuild Team of AI Agents designs,
+  writes and builds it.
+- **What you have.** Manage your Team, Projects and App Store apps.
 
 Setup for every client, and what the server can do, is at
 <https://air.build/docs/mcp/>.

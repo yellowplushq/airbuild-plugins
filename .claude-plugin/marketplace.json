@@ -1,6 +1,6 @@
 {
   "name": "airbuild",
-  "description": "Build App Store ready iPhone apps from your own AI assistant.",
+  "description": "Make, test and ship iPhone apps from your own AI assistant.",
   "owner": {
     "name": "Yellow Plus",
     "email": "support@yellowplus.app"
@@ -9,7 +9,7 @@
     {
       "name": "airbuild",
       "source": "./",
-      "description": "Build App Store ready iPhone apps from an idea. AirBuild writes and builds the app in the cloud, runs it on a Simulator, and takes it to TestFlight and the App Store."
+      "description": "Test and ship the iPhone app your coding agent writes, have a Team of AI Agents build one for you, and manage the apps and Team you have in AirBuild."
     }
   ]
 }
