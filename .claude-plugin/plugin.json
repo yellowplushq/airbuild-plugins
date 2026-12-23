@@ -1,0 +1,16 @@
+{
+  "name": "airbuild",
+  "displayName": "AirBuild",
+  "version": "1.0.0",
+  "description": "Build iOS apps with your AirBuild Team: message your Projects and AI Agents, try builds on the Simulator, and manage TestFlight and the App Store.",
+  "author": {
+    "name": "Yellow Plus",
+    "email": "support@yellowplus.app",
+    "url": "https://air.build"
+  },
+  "homepage": "https://air.build/docs/mcp/",
+  "repository": "https://github.com/yellowplushq/airbuild-plugins",
+  "license": "MIT",
+  "keywords": ["airbuild", "ios", "app builder", "ai agents", "mcp", "swift", "xcode", "app store"],
+  "mcpServers": "./mcp.json"
+}

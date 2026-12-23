@@ -1,0 +1,15 @@
+{
+  "name": "airbuild",
+  "description": "Work with your AirBuild Team from your own AI assistant.",
+  "owner": {
+    "name": "Yellow Plus",
+    "email": "support@yellowplus.app"
+  },
+  "plugins": [
+    {
+      "name": "airbuild",
+      "source": "./",
+      "description": "Build iOS apps with your AirBuild Team: message your Projects and AI Agents, try builds on the Simulator, and manage TestFlight and the App Store."
+    }
+  ]
+}

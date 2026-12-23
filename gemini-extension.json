@@ -1,0 +1,10 @@
+{
+  "name": "airbuild",
+  "version": "1.0.0",
+  "description": "Build iOS apps with your AirBuild Team: message your Projects and AI Agents, try builds on the Simulator, and manage TestFlight and the App Store.",
+  "mcpServers": {
+    "airbuild": {
+      "httpUrl": "https://mcp.air.build/mcp"
+    }
+  }
+}
