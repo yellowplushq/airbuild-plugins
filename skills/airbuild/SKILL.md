@@ -23,7 +23,7 @@ If the AirBuild tools are missing, the server `https://mcp.air.build/mcp` still 
 
 ## Your own code
 
-Keep writing the code yourself. AirBuild's tools do not compile or upload it: when a build is needed, ask the Agents to make it in the app's Project. Then test it under Try the app on a Simulator, and ship it under App Store and TestFlight.
+Keep writing the code yourself. AirBuild's tools do not compile or upload it: when a build is needed, give the Agents the code in the app's Project and ask them to make it. Then test it under Try the app on a Simulator, and ship it under App Store and TestFlight.
 
 ## Have the Agents make an app
 
