@@ -4,9 +4,8 @@ The AirBuild MCP server, `https://mcp.air.build/mcp`, packaged for the places
 that install MCP servers as plugins. Use [AirBuild](https://air.build) from the AI
 assistant you already have, in any of these ways or several at once:
 
-- **Your own code.** Your coding agent writes the app; AirBuild runs it on a cloud
-  Simulator and, once you have uploaded a build, handles TestFlight and the App
-  Store.
+- **Your own code.** Your coding agent writes the app; AirBuild helps it test on a
+  cloud Simulator and ship through TestFlight and the App Store.
 - **Your Agents.** Describe an app, and your AirBuild Team of AI Agents designs,
   writes and builds it.
 - **What you have.** Manage your Team, Projects and App Store apps.

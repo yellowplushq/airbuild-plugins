@@ -1,7 +1,7 @@
 {
   "name": "airbuild",
   "version": "1.0.0",
-  "description": "Test and ship the iPhone app your coding agent writes, have a Team of AI Agents build one for you, and manage the apps and Team you have in AirBuild.",
+  "description": "Test and ship the app your coding agent writes, have a Team of AI Agents build one for you, and manage the apps and Team you have in AirBuild.",
   "mcpServers": {
     "airbuild": {
       "httpUrl": "https://mcp.air.build/mcp"

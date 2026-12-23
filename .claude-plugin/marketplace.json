@@ -1,6 +1,6 @@
 {
   "name": "airbuild",
-  "description": "Make, test and ship iPhone apps from your own AI assistant.",
+  "description": "Make, test and ship apps from your own AI assistant.",
   "owner": {
     "name": "Yellow Plus",
     "email": "support@yellowplus.app"
@@ -9,7 +9,7 @@
     {
       "name": "airbuild",
       "source": "./",
-      "description": "Test and ship the iPhone app your coding agent writes, have a Team of AI Agents build one for you, and manage the apps and Team you have in AirBuild."
+      "description": "Test and ship the app your coding agent writes, have a Team of AI Agents build one for you, and manage the apps and Team you have in AirBuild."
     }
   ]
 }
