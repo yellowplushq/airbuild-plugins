@@ -1,10 +1,10 @@
 # AirBuild plugins
 
 The AirBuild MCP server, `https://mcp.air.build/mcp`, packaged for the places
-that install MCP servers as plugins. The server itself lets a person's own AI
-assistant take part in their [AirBuild](https://air.build) Team as them: send
-messages to Projects, talk to the Team's AI Agents and hear back, follow what
-they are building, and manage Projects, group chats, Agents and people.
+that install MCP servers as plugins. With it you can make App Store ready iPhone
+apps, and more, from the AI assistant you already use: say what you want, and
+[AirBuild](https://air.build) builds it in the cloud, runs it on a Simulator and
+takes it to TestFlight and the App Store.
 
 Setup for every client, and what the server can do, is at
 <https://air.build/docs/mcp/>.

@@ -2,7 +2,7 @@
   "name": "airbuild",
   "displayName": "AirBuild",
   "version": "1.0.0",
-  "description": "Build iOS apps with your AirBuild Team: message your Projects and AI Agents, try builds on the Simulator, and manage TestFlight and the App Store.",
+  "description": "Build App Store ready iPhone apps from an idea. AirBuild writes and builds the app in the cloud, runs it on a Simulator, and takes it to TestFlight and the App Store.",
   "author": {
     "name": "Yellow Plus",
     "email": "support@yellowplus.app",
